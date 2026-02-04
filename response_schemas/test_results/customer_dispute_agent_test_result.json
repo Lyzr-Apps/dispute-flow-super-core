@@ -1,0 +1,24 @@
+{
+  "agent_name": "Customer Dispute Agent",
+  "agent_id": "69834699983ed3087c5bba95",
+  "test_message": "Hi, I want to dispute a transaction on my card. My customer ID is CUST12345.",
+  "expected_purpose": "Conducts conversational dispute intake - verifies customer identity, fetches transactions, collects dispute details, and submits disputes",
+  "timestamp": "2026-02-04T13:17:34.435752",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "customerID": "CUST12345",
+      "transactionID": "",
+      "disputeCategory": "",
+      "disputeReason": "",
+      "confirmationNumber": ""
+    },
+    "metadata": {
+      "agent_name": "Customer Dispute Agent",
+      "timestamp": "2023-08-30T12:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"customerID\": \"CUST12345\",\n    \"transactionID\": \"\",\n    \"disputeCategory\": \"\",\n    \"disputeReason\": \"\",\n    \"confirmationNumber\": \"\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Customer Dispute Agent\",\n    \"timestamp\": \"2023-08-30T12:00:00Z\"\n  }\n}\n\n  "
+}

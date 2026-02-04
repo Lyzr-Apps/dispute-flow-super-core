@@ -1,0 +1,60 @@
+{
+  "nodes": [
+    {
+      "id": "customer_input",
+      "type": "Input",
+      "label": "Customer Portal",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "customer_dispute_agent",
+      "type": "Agent",
+      "label": "Customer Dispute Agent",
+      "nodeCategory": "agent",
+      "agentId": "69834699983ed3087c5bba95"
+    },
+    {
+      "id": "dispute_event",
+      "type": "Input",
+      "label": "New Dispute Event",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "ai_verdict_agent",
+      "type": "Agent",
+      "label": "AI Verdict Agent",
+      "nodeCategory": "agent",
+      "agentId": "698346aab1872b34700d6673"
+    },
+    {
+      "id": "customer_output",
+      "type": "Output",
+      "label": "Dispute Submitted",
+      "nodeCategory": "end"
+    },
+    {
+      "id": "verdict_output",
+      "type": "Output",
+      "label": "Verdict Generated",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "customer_input",
+      "target": "customer_dispute_agent"
+    },
+    {
+      "source": "customer_dispute_agent",
+      "target": "customer_output"
+    },
+    {
+      "source": "dispute_event",
+      "target": "ai_verdict_agent"
+    },
+    {
+      "source": "ai_verdict_agent",
+      "target": "verdict_output"
+    }
+  ]
+}

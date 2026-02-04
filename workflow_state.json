@@ -1,0 +1,49 @@
+{
+  "workflow_name": "Credit Card Dispute Management System",
+  "workflow_type": "multiple_independent_agents",
+  "created_at": "2026-02-04T00:00:00Z",
+  "agents": [
+    {
+      "agent_id": "69834699983ed3087c5bba95",
+      "name": "Customer Dispute Agent",
+      "type": "independent",
+      "role": "Customer dispute intake specialist",
+      "trigger": "Start Chat on Customer Portal",
+      "provider": "OpenAI",
+      "model": "gpt-4o",
+      "temperature": 0.4,
+      "top_p": 1,
+      "response_schema": "response_schemas/customer_dispute_agent_response.json"
+    },
+    {
+      "agent_id": "698346aab1872b34700d6673",
+      "name": "AI Verdict Agent",
+      "type": "independent",
+      "role": "Dispute analysis specialist",
+      "trigger": "Auto-triggered on new dispute submission",
+      "provider": "OpenAI",
+      "model": "gpt-4o",
+      "temperature": 0.3,
+      "top_p": 1,
+      "response_schema": "response_schemas/ai_verdict_agent_response.json"
+    }
+  ],
+  "workflow_nodes": [
+    "customer_input",
+    "customer_dispute_agent",
+    "dispute_event",
+    "ai_verdict_agent",
+    "customer_output",
+    "verdict_output"
+  ],
+  "parallel_flows": [
+    {
+      "flow_name": "Customer Portal Flow",
+      "path": "customer_input → customer_dispute_agent → customer_output"
+    },
+    {
+      "flow_name": "Agent Dashboard Flow",
+      "path": "dispute_event → ai_verdict_agent → verdict_output"
+    }
+  ]
+}

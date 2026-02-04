@@ -1,0 +1,23 @@
+{
+  "agent_name": "AI Verdict Agent",
+  "agent_id": "698346aab1872b34700d6673",
+  "test_message": "Analyze this dispute: Customer CUST12345 is disputing a transaction at 'Amazon Marketplace' for $249.99 made on 2026-02-01. They claim they never made this purchase and don't recognize the merchant. The customer has no previous dispute history.",
+  "expected_purpose": "Analyzes submitted disputes and generates preliminary verdicts with confidence scores and reasoning",
+  "timestamp": "2026-02-04T13:17:43.730709",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "verdict": "APPROVE",
+      "confidenceScore": "85",
+      "reasoning": "The customer, identified as CUST12345, has no previous history of disputes, which lends credibility to their claim of not recognizing the merchant or making the purchase. The transaction was made with 'Amazon Marketplace', a commonly targeted merchant for unauthorized transactions. Without any history of similar disputes, it is more likely that this is a genuine case of unauthorized transaction.",
+      "riskFactors": "First-time dispute, unfamiliar merchant to customer, potentially large transaction amount"
+    },
+    "metadata": {
+      "agent_name": "AI Verdict Agent",
+      "timestamp": "2023-11-27T13:23:35.000Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"verdict\": \"APPROVE\",\n    \"confidenceScore\": \"85\",\n    \"reasoning\": \"The customer, identified as CUST12345, has no previous history of disputes, which lends credibility to their claim of not recognizing the merchant or making the purchase. The transaction was made with 'Amazon Marketplace', a commonly targeted merchant for unauthorized transactions. Without any history of similar disputes, it is more likely that this is a genuine case of unauthorized transaction.\",\n    \"riskFactors\": \"First-time dispute, unfamiliar merchant to customer, potentially large transaction amount\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"AI Verdict Agent\",\n    \"timestamp\": \"2023-11-27T13:23:35.000Z\"\n  }\n}"
+}

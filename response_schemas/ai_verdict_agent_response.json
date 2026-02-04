@@ -1,0 +1,49 @@
+{
+  "agent_name": "AI Verdict Agent",
+  "agent_id": "698346aab1872b34700d6673",
+  "agent_purpose": "dispute_analysis",
+  "description": "Automatically analyzes submitted disputes, reviews transaction patterns, dispute history, and category to generate preliminary verdict with confidence score and reasoning",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "verdict": "string",
+      "confidenceScore": "string",
+      "reasoning": "string",
+      "riskFactors": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "verdict": "APPROVE",
+      "confidenceScore": "85",
+      "reasoning": "The customer, identified as CUST12345, has no previous history of disputes, which lends credibility to their claim of not recognizing the merchant or making the purchase. The transaction was made with 'Amazon Marketplace', a commonly targeted merchant for unauthorized transactions. Without any history of similar disputes, it is more likely that this is a genuine case of unauthorized transaction.",
+      "riskFactors": "First-time dispute, unfamiliar merchant to customer, potentially large transaction amount"
+    },
+    "metadata": {
+      "agent_name": "AI Verdict Agent",
+      "timestamp": "2023-11-27T13:23:35.000Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-04T13:17:43.731448",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "verdict": "APPROVE",
+      "confidenceScore": "85",
+      "reasoning": "The customer, identified as CUST12345, has no previous history of disputes, which lends credibility to their claim of not recognizing the merchant or making the purchase. The transaction was made with 'Amazon Marketplace', a commonly targeted merchant for unauthorized transactions. Without any history of similar disputes, it is more likely that this is a genuine case of unauthorized transaction.",
+      "riskFactors": "First-time dispute, unfamiliar merchant to customer, potentially large transaction amount"
+    },
+    "metadata": {
+      "agent_name": "AI Verdict Agent",
+      "timestamp": "2023-11-27T13:23:35.000Z"
+    }
+  },
+  "test_passed": true
+}

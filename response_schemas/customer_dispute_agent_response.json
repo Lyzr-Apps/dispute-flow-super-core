@@ -1,0 +1,52 @@
+{
+  "agent_name": "Customer Dispute Agent",
+  "agent_id": "69834699983ed3087c5bba95",
+  "agent_purpose": "dispute_intake",
+  "description": "Conducts conversational dispute intake - verifies customer identity, fetches and displays their transactions, collects dispute reason/category, and submits the dispute to the system",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "customerID": "string",
+      "transactionID": "string",
+      "disputeCategory": "string",
+      "disputeReason": "string",
+      "confirmationNumber": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "customerID": "CUST12345",
+      "transactionID": "",
+      "disputeCategory": "",
+      "disputeReason": "",
+      "confirmationNumber": ""
+    },
+    "metadata": {
+      "agent_name": "Customer Dispute Agent",
+      "timestamp": "2023-08-30T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-04T13:17:34.436274",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "customerID": "CUST12345",
+      "transactionID": "",
+      "disputeCategory": "",
+      "disputeReason": "",
+      "confirmationNumber": ""
+    },
+    "metadata": {
+      "agent_name": "Customer Dispute Agent",
+      "timestamp": "2023-08-30T12:00:00Z"
+    }
+  },
+  "test_passed": true
+}
